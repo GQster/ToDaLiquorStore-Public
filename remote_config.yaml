@@ -22,11 +22,11 @@ overpassQuery: >
   );
   out center;
 nominatimTerms:
+  - "[shop=alcohol]"
+  - "[shop=wine]"
+  - "[shop=beverages]"
   - "liquor store"
-  - "packie"
   - "wine spirits"
-  - "wine beer"
-  - "beverage center"
 searchKeywords:
   - "liquor"
   - "spirits"
